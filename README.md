@@ -1,49 +1,57 @@
-# Hi there 👋, I'm Prasoon Kumar!
+# Prasoon Kumar
 
-Welcome to my GitHub profile!  
-I'm a BTech student at GLA University with a passion for learning and building things with technology.
+### Computer Science Student · Software Developer
 
-## 🚀 About Me
+I am a Computer Science undergraduate at **GLA University, Mathura**, interested in **software engineering, backend development, and building reliable web applications**.
 
-- 🎓 Currently pursuing BTech at **GLA University**
-- 💻 Skilled in **Python** and **Java**
-- 📊 Learning **Data Science**
-- 🌐 Exploring **Web Development**
-- 🧩 Improving my **Data Structures & Algorithms (DSA)**
-- 🤖 Interested in AI, Machine Learning, and software development
-
-## 🛠️ Skills
-
-- **Programming Languages:** Python, Java
-- **Web Development:** HTML, CSS, JavaScript (learning), frameworks (exploring)
-- **Data Science:** Python for data analysis, starting out with libraries like Pandas, NumPy, and Matplotlib
-- **Data Structures & Algorithms:** Practicing DSA concepts and problem-solving
-- **Tools:** Git, GitHub, VS-Code
-
-## 🌱 Currently Learning
-
-- Advanced Python for Data Science
-- Machine Learning basics
-- Full-stack web development
-- DSA (Data Structures & Algorithms)
-
-## 🏆 LeetCode Stats
-
-[![LeetCode user pirsoonkumar](https://img.shields.io/badge/dynamic/json?style=flat-square&label=LeetCode%20Solved&query=solved&url=https://leetcode-stats-api.herokuapp.com/pirsoonkumar&color=orange)](https://leetcode.com/u/pirsoonkumar/)
-
-![LeetCode Stats Card](https://leetcard.jacoblin.cool/pirsoonkumar?theme=dark&font=Baloo&ext=contest)
-
-## 📫 How to reach me
-
-- Email: [pirsoonkumar@gmail.com](mailto:pirsoonkumar@gmail.com)
-- LinkedIn: [https://www.linkedin.com/in/prasoonkumarrajput/](https://www.linkedin.com/in/prasoonkumarrajput/)
-- LeetCode: [https://leetcode.com/u/pirsoonkumar/](https://leetcode.com/u/pirsoonkumar/)
-
-## 📈 GitHub Stats
-
-![Prasoon's GitHub stats](https://github-readme-stats.vercel.app/api?username=PrasoonKumar9759&show_icons=true&theme=radical)
+I enjoy learning new technologies, understanding how systems work, and turning ideas into practical solutions. I am currently focused on strengthening my programming fundamentals and developing production-oriented applications.
 
 ---
 
-Thanks for visiting my profile! Feel free to check out my repositories and connect.
+## Technical Skills
 
+### Programming Languages
+
+`Java` · `JavaScript` · `C++` · `Python`
+
+### Web Technologies
+
+`HTML` · `CSS` · `React.js` · `Node.js` · `Express.js`
+
+### Databases
+
+`MongoDB` · `MySQL`
+
+### Tools & Technologies
+
+`Git` · `GitHub` · `Postman` · `Tailwind CSS` · `Vite` · `Socket.IO`
+
+### Core Computer Science
+
+`Data Structures & Algorithms` · `Object-Oriented Programming`
+`Database Management Systems` · `Operating Systems` · `Computer Networks`
+
+---
+
+## Currently Learning
+
+* Advanced Java
+* Backend Development
+* Real-Time Web Applications
+* System Design Fundamentals
+
+---
+
+## Coding Profiles
+
+* **LeetCode:** [Leetcode](https://leetcode.com/u/pirsoonkumar/)
+* **Codeforces:** [Codeforces](https://codeforces.com/profile/PrasoonKumar)
+
+---
+
+## Connect With Me
+**Email:** pirsoonkumar@gmail.com
+
+---
+
+> Building, learning, and improving — one problem at a time.
